@@ -1,3 +1,8 @@
+# ==========================================
+# AI-US | 美国 AI 服务规则集
+# 按公司总部及最终母公司归属
+# ==========================================
+
 # AI 搜索 / 对话 / 聚合
 +.duck.ai
 +.consensus.app
@@ -22,6 +27,14 @@
 +.morphic.sh
 +.websim.ai
 +.eraser.io
++.cursor.com
++.cursor.sh
++.cursorapi.com
++.replit.com
++.githubcopilot.com
+api.githubcopilot.com
+copilot-proxy.githubusercontent.com
+default.exp-tas.com
 
 # AI 创作 / 娱乐
 +.character.ai
@@ -36,35 +49,45 @@
 
 # AI 音乐
 +.sonauto.ai
++.suno.com
++.udio.com
 
 # AI 视频 / 演示 / 办公
 +.gamma.app
++.runwayml.com
++.lovable.dev
 
 # AI 语音 / 翻译
++.elevenlabs.io
 +.maestra.ai
++.deepgram.com
++.assemblyai.com
 
 # AI 模型服务 / 推理
 +.h2o.ai
 +.inceptionlabs.ai
 +.arcee.ai
 +.tinfoil.sh
++.fireworks.ai
++.together.ai
++.replicate.com
++.groq.com
++.cerebras.ai
++.ai21.com
++.writer.com
++.glean.com
++.vercel.ai
 
 # AI 其他应用
 +.shannon-ai.com
 +.newly.app
-+.freebuff.com0
 
-+.musely.ai
-+.venice.ai
-+.lumo.proton.me
-
-# brave / AI
+# Brave AI
 cdn.search.brave.com
 +.brave.com
 
-# duck / duckAI
+# DuckDuckGo AI
 +.duckduckgo.com
-+.duck.ai
 
 # OpenAI / ChatGPT / Sora / Codex
 +.openai.com
@@ -79,12 +102,13 @@ cdn.search.brave.com
 +.claude.ai
 +.claude.com
 
-# Google Gemini / AI Studio / Gemini API
+# Google Gemini / AI Studio / DeepMind
 gemini.google.com
 ai.google.dev
 aistudio.google.com
 generativelanguage.googleapis.com
 +.deepmind.google
++.googlelabs.com
 
 # xAI / Grok
 +.x.ai
@@ -92,30 +116,16 @@ generativelanguage.googleapis.com
 
 # Perplexity
 +.perplexity.ai
+labs.perplexity.ai
 
 # Meta AI
 meta.ai
 +.meta.ai
 
-# Microsoft Copilot / AI
+# Microsoft Copilot
 copilot.microsoft.com
 +.copilot.microsoft.com
 +.microsoft.ai
-
-# GitHub Copilot
-# 注意：GitHub 主域名范围较大，若不希望所有 GitHub 流量走 AI 线路，
-# 可删除上面一行，改用下列精确域名
-api.githubcopilot.com
-copilot-proxy.githubusercontent.com
-default.exp-tas.com
-
-# Cursor
-+.cursor.com
-+.cursor.sh
-+.cursorapi.com
-
-# Replit AI
-+.replit.com
 
 # Hugging Face
 +.huggingface.co
@@ -124,162 +134,21 @@ default.exp-tas.com
 # Stability AI
 +.stability.ai
 
-# Runway
-+.runwayml.com
-
-# ElevenLabs
-+.elevenlabs.io
-
-# Suno
-+.suno.com
-
-# Udio
-+.udio.com
-
-# Character.AI
-+.character.ai
-
-# Poe
-+.poe.com
+# NVIDIA AI
++.nvidia.ai
 
 # Amazon Bedrock / AWS AI
 bedrock.us-east-1.amazonaws.com
 bedrock-runtime.us-east-1.amazonaws.com
 
-# NVIDIA AI
-+.nvidia.com
-+.nvidia.ai
+# Poe / Quora
++.poe.com
 
-# AI21 Labs
-+.ai21.com
-
-# Writer
-+.writer.com
-
-# Glean
-+.glean.com
-
-# Fireworks AI
-+.fireworks.ai
-
-# Together AI
-+.together.ai
-
-# Replicate
-+.replicate.com
-
-# Groq
-+.groq.com
-
-# Cerebras
-+.cerebras.ai
-
-# Deepgram
-+.deepgram.com
-
-# AssemblyAI
-+.assemblyai.com
-
-# Vercel AI
-+.vercel.ai
-
-# Lovable
-+.lovable.dev
+# Cursor / AI 开发
++.cursor.com
++.cursor.sh
++.cursorapi.com
 
 # Windsurf / Codeium
 +.windsurf.com
 +.codeium.com
-
-# Perplexity Labs / Labs
-labs.perplexity.ai
-
-# Google DeepMind 英国研发机构
-+.deepmind.google
-
-# Synthesia
-+.synthesia.io
-
-# Stability AI（英国起源，现总部归属需按公司当前架构确认）
-+.stability.ai
-
-# Faculty AI
-+.faculty.ai
-
-# Graphcore
-+.graphcore.ai
-
-# Mistral AI / Le Chat
-+.mistral.ai
-+.mistral.chat
-
-# Hugging Face 法国起源，但现为美国总部公司
-# 已统一放在 AI-US，不在此重复
-
-# Kyutai
-+.kyutai.org
-
-# DeepL
-+.deepl.com
-
-# Aleph Alpha
-+.aleph-alpha.com
-
-# Black Forest Labs
-+.blackforestlabs.ai
-
-# Cohere
-+.cohere.com
-
-# Waabi
-+.waabi.ai
-
-# Vector Institute
-+.vectorinstitute.ai
-
-# AI21 Labs
-+.ai21.com
-
-# D-ID
-+.d-id.com
-
-# Run:ai
-+.run.ai
-
-# Aporia
-+.aporia.com
-# Sakana AI
-+.sakana.ai
-
-# Preferred Networks
-+.preferred.jp
-
-# NTT AI
-+.ntt.com
-
-# Naver HyperCLOVA
-+.navercorp.com
-+.clova.ai
-
-# LG AI Research
-+.lgresearch.ai
-
-# Kakao AI
-+.kakao.com
-
-# Upstage
-+.upstage.ai
-
-# AI Singapore
-+.aisingapore.org
-
-# SEA / Garena AI
-+.sea.com
-
-# G42 / Core42
-+.g42.ai
-+.core42.ai
-
-# Technology Innovation Institute / Falcon
-+.tii.ae
-
-
