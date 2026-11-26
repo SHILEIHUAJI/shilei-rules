@@ -22,7 +22,7 @@
 
 | 类型 | 数量 |
 | :--- | :--- |
-| DOMAIN-SUFFIX(text) | 562 |
+| DOMAIN-SUFFIX(text) | 563 |
 | DOMAIN-SUFFIX | 115 |
 | DOMAIN | 73 |
 | DOMAIN(text) | 72 |
@@ -41,7 +41,7 @@
 
 | 规则内容 | 出现在 |
 | :--- | :--- |
-| `+.surrit.com` | custom-proxy.list, test.list |
+| `+.surrit.com` | test.list, custom-proxy.list |
 
 <!-- STATS_END -->
 
