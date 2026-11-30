@@ -13,6 +13,7 @@ music.gdstudio.org
 
 # 泛域名匹配 (主域名 + 所有子域名)
 ## 其他
++.cztv.com
 +.bdcgslb.com
 +.sjxydc.com
 ##码云
@@ -24,6 +25,7 @@ music.gdstudio.org
 +.koowo.cn
 +.koowo.com
 +.kuwo.cn
+
 +.data.microsoft.com
 +.apple.com.cn
 +.viayoo.com
