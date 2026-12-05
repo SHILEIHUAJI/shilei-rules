@@ -4,7 +4,11 @@ edge.microsoft.com
 music.znnu.com
 client-rapi-missav.recombee.com
 music.gdstudio.xyz
+
 # ========== 泛域名 DOMAIN-SUFFIX → +. ==========
+
+##音乐api
++.gdstudio.xyz
 
 ## 壁纸
 +.wallhaven.cc
