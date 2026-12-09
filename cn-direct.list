@@ -15,6 +15,7 @@ yumao.puata.info
 res2-yct5ep.opinstallinit.com
 stat2-yct5ep.opinstallinit.com
 image.chips-cloud.com
+ott.mobaibox.com
 
 # 泛域名匹配 (主域名 + 所有子域名)
 ## 其他
@@ -32,6 +33,7 @@ image.chips-cloud.com
 +.koowo.com
 +.kuwo.cn
 
++.mobaibox.com
 +.chips-cloud.com
 +.tuya.com
 +.tuyacn.com
