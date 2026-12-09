@@ -7,7 +7,7 @@
 | Reject-Manually.list | 68 |
 | bytedance-global.list | 10 |
 | claude-ai.yaml | 6 |
-| cn-direct.list | 334 |
+| cn-direct.list | 336 |
 | custom-proxy.list | 63 |
 | google-android.yaml | 11 |
 | my-rules.yaml | 202 |
@@ -16,13 +16,13 @@
 | u-s-a.yaml | 4 |
 | vivo-ads.yaml | 86 |
 | zijie-cn.list | 56 |
-| **全库去重总计** | **939** |
+| **全库去重总计** | **941** |
 
 ### 🏷️ 规则类型分布
 
 | 类型 | 数量 |
 | :--- | :--- |
-| DOMAIN-SUFFIX(text) | 567 |
+| DOMAIN-SUFFIX(text) | 569 |
 | DOMAIN-SUFFIX | 115 |
 | DOMAIN | 73 |
 | DOMAIN(text) | 72 |
