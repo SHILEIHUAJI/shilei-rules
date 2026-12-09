@@ -22,9 +22,9 @@
 
 | 类型 | 数量 |
 | :--- | :--- |
-| DOMAIN-SUFFIX(text) | 569 |
+| DOMAIN-SUFFIX(text) | 570 |
 | DOMAIN-SUFFIX | 115 |
-| DOMAIN(text) | 76 |
+| DOMAIN(text) | 75 |
 | DOMAIN | 73 |
 | PROCESS-NAME | 52 |
 | RULE-SET | 22 |
