@@ -14,24 +14,24 @@
 | telemetry-ip.list | 9 |
 | termux.list | 3 |
 | test.list | 1 |
-| u-s-a.yaml | 4 |
+| u-s-a.yaml | 5 |
 | vivo-ads.yaml | 86 |
 | zijie-cn.list | 56 |
-| **全库去重总计** | **955** |
+| **全库去重总计** | **956** |
 
 ### 🏷️ 规则类型分布
 
 | 类型 | 数量 |
 | :--- | :--- |
 | DOMAIN-SUFFIX(text) | 570 |
-| DOMAIN-SUFFIX | 115 |
+| DOMAIN-SUFFIX | 116 |
 | DOMAIN(text) | 76 |
 | DOMAIN | 73 |
 | PROCESS-NAME | 52 |
 | RULE-SET | 22 |
 | AND | 22 |
-| DOMAIN-KEYWORD | 9 |
 | IP-CIDR(text) | 9 |
+| DOMAIN-KEYWORD | 9 |
 | IP-CIDR | 7 |
 | MATCH | 3 |
 | SRC-IP-CIDR | 2 |
