@@ -11,6 +11,7 @@
 | custom-proxy.list | 63 |
 | google-android.yaml | 11 |
 | my-rules.yaml | 202 |
+| telemetry-ip.list | 0 |
 | termux.list | 3 |
 | test.list | 1 |
 | u-s-a.yaml | 4 |
