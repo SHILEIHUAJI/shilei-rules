@@ -25,15 +25,15 @@
 | :--- | :--- |
 | DOMAIN-SUFFIX(text) | 571 |
 | DOMAIN-SUFFIX | 115 |
-| DOMAIN(text) | 83 |
+| DOMAIN(text) | 77 |
 | DOMAIN | 73 |
 | PROCESS-NAME | 52 |
 | RULE-SET | 22 |
 | AND | 22 |
 | DOMAIN-KEYWORD | 9 |
+| IP-CIDR(text) | 9 |
 | IP-CIDR | 7 |
 | MATCH | 3 |
-| IP-CIDR(text) | 3 |
 | SRC-IP-CIDR | 2 |
 | SUB-RULE | 2 |
 | DOMAIN-REGEX | 1 |
