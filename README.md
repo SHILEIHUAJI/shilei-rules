@@ -23,7 +23,7 @@
 
 | 类型 | 数量 |
 | :--- | :--- |
-| DOMAIN-SUFFIX(text) | 574 |
+| DOMAIN-SUFFIX(text) | 573 |
 | DOMAIN-SUFFIX | 111 |
 | DOMAIN(text) | 76 |
 | DOMAIN | 73 |
