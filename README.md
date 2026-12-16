@@ -5,7 +5,7 @@
 | :--- | :--- |
 | AI-US.list | 95 |
 | Reject-Manually.list | 68 |
-| U-S-A.list | 6 |
+| U-S-A.list | 7 |
 | bytedance-global.list | 10 |
 | claude-ai.yaml | 6 |
 | cn-direct.list | 343 |
@@ -17,7 +17,7 @@
 | test.list | 1 |
 | vivo-ads.yaml | 86 |
 | zijie-cn.list | 56 |
-| **全库去重总计** | **952** |
+| **全库去重总计** | **953** |
 
 ### 🏷️ 规则类型分布
 
@@ -25,13 +25,13 @@
 | :--- | :--- |
 | DOMAIN-SUFFIX(text) | 569 |
 | DOMAIN-SUFFIX | 111 |
-| DOMAIN(text) | 77 |
+| DOMAIN(text) | 78 |
 | DOMAIN | 73 |
 | PROCESS-NAME | 52 |
 | RULE-SET | 22 |
 | AND | 22 |
-| DOMAIN-KEYWORD | 9 |
 | IP-CIDR(text) | 9 |
+| DOMAIN-KEYWORD | 9 |
 | IP-CIDR | 7 |
 | MATCH | 3 |
 | SRC-IP-CIDR | 2 |
