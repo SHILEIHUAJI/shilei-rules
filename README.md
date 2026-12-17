@@ -4,7 +4,7 @@
 | 规则集名称 | 唯一规则数量 |
 | :--- | :--- |
 | AI-US.list | 95 |
-| Reject-Manually.list | 68 |
+| Reject-Manually.list | 70 |
 | U-S-A.list | 8 |
 | bytedance-global.list | 10 |
 | claude-ai.yaml | 6 |
@@ -17,15 +17,15 @@
 | test.list | 1 |
 | vivo-ads.yaml | 86 |
 | zijie-cn.list | 56 |
-| **全库去重总计** | **954** |
+| **全库去重总计** | **956** |
 
 ### 🏷️ 规则类型分布
 
 | 类型 | 数量 |
 | :--- | :--- |
-| DOMAIN-SUFFIX(text) | 569 |
+| DOMAIN-SUFFIX(text) | 570 |
 | DOMAIN-SUFFIX | 111 |
-| DOMAIN(text) | 79 |
+| DOMAIN(text) | 80 |
 | DOMAIN | 73 |
 | PROCESS-NAME | 52 |
 | RULE-SET | 22 |
