@@ -8,7 +8,7 @@
 | U-S-A.list | 8 |
 | bytedance-global.list | 10 |
 | claude-ai.yaml | 6 |
-| cn-direct.list | 343 |
+| cn-direct.list | 344 |
 | custom-proxy.list | 57 |
 | google-android.yaml | 11 |
 | my-rules.yaml | 202 |
@@ -17,7 +17,7 @@
 | test.list | 1 |
 | vivo-ads.yaml | 86 |
 | zijie-cn.list | 56 |
-| **全库去重总计** | **954** |
+| **全库去重总计** | **955** |
 
 ### 🏷️ 规则类型分布
 
@@ -25,7 +25,7 @@
 | :--- | :--- |
 | DOMAIN-SUFFIX(text) | 569 |
 | DOMAIN-SUFFIX | 111 |
-| DOMAIN(text) | 79 |
+| DOMAIN(text) | 80 |
 | DOMAIN | 73 |
 | PROCESS-NAME | 52 |
 | RULE-SET | 22 |
