@@ -15,9 +15,9 @@
 | telemetry-ip.list | 9 |
 | termux.list | 3 |
 | test.list | 1 |
-| vivo-ads.yaml | 86 |
+| vivo-ads.yaml | 90 |
 | zijie-cn.list | 56 |
-| **全库去重总计** | **956** |
+| **全库去重总计** | **960** |
 
 ### 🏷️ 规则类型分布
 
@@ -27,7 +27,7 @@
 | DOMAIN-SUFFIX | 111 |
 | DOMAIN(text) | 80 |
 | DOMAIN | 73 |
-| PROCESS-NAME | 52 |
+| PROCESS-NAME | 56 |
 | RULE-SET | 22 |
 | AND | 22 |
 | DOMAIN-KEYWORD | 9 |
