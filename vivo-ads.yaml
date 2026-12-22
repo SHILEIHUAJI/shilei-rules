@@ -109,3 +109,10 @@ payload:
   - PROCESS-NAME,com.vivo.pushservice
   - PROCESS-NAME,com.vivo.gallery
   - PROCESS-NAME,com.android.filemanager
+  - PROCESS-NAME,com.vivo.connbase
+  - PROCESS-NAME,com.vivo.pem
+  - PROCESS-NAME,com.vivo.gamecube
+  - PROCESS-NAME,com.android.settings
+
+
+  
